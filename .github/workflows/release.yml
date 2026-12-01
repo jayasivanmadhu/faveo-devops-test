@@ -8,7 +8,7 @@ on:
         required: true
       faveo_release_id:
         description: "Faveo Release ID"
-        required: false
+        required: true
 jobs:
   deploy:
     runs-on: ubuntu-latest
