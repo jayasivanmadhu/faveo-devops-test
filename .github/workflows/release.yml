@@ -1,0 +1,16 @@
+name: Release Pipeline
+run-name: "Faveo Release [faveo:${{ inputs.faveo_release_id }}]"
+on:
+  workflow_dispatch:
+    inputs:
+      release_version:
+        description: "Release version / identifier"
+        required: true
+      faveo_release_id:
+        description: "Faveo Release ID"
+        required: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Deploying ${{ inputs.release_version }} for Faveo Release ${{ inputs.faveo_release_id }}"
